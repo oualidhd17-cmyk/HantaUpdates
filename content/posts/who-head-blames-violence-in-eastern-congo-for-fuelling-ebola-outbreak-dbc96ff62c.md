@@ -1,0 +1,68 @@
+---
+title: "WHO head blames violence in eastern Congo for fuelling Ebola outbreak"
+description: "WHO head blames violence in eastern Congo for fuelling Ebola outbreak Morning Star | The People’s Daily | Morning Star"
+slug: "who-head-blames-violence-in-eastern-congo-for-fuelling-ebola-outbreak-dbc96ff62c"
+category: "Outbreaks"
+region: "United Kingdom"
+source: "Google News / United Kingdom"
+source_url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZG9RY1VGZl9lTVJUQW9DeFJNaWc1VkpWZml6NWFXQy1KWG1KWVF5V1ZEblNoemw3azlraFppdG5CVkZxRG9YVUpZejFoU3JJOUZaUmxVY1Q5U2EzZ1lCTDZWRkpLYjNHMjR4M0VkV1BzcHZZUklsZmFfeGZ6QVZUQ09IMUlRRTdKN1NkVkF2WHdkUzdhd3pFSnM3X3JPNGgxVHg5Rw?oc=5"
+source_confidence: "medium"
+published_at: "Mon, 21 Dec 2026 20:09:35 GMT"
+generated_at: "2026-12-21T23:53:19.570702+00:00"
+image_url: "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+trend: "outbreak"
+keywords:
+  - "outbreak"
+  - "outbreaks"
+  - "united kingdom health news"
+  - "health trends"
+  - "medical news"
+  - "public health"
+  - "head"
+  - "blames"
+  - "violence"
+  - "eastern"
+  - "congo"
+  - "fuelling"
+  - "ebola"
+  - "morning"
+  - "star"
+  - "people"
+  - "daily"
+---
+
+# WHO head blames violence in eastern Congo for fuelling Ebola outbreak
+
+WHO head blames violence in eastern Congo for fuelling Ebola outbreak Morning Star | The People’s Daily | Morning Star
+
+## Why this topic is trending
+
+This update was selected because it is connected to a detected health trend in **United Kingdom**.
+
+Tracked trend: **outbreak**.
+
+## What happened
+
+This update is part of a wider health signal being monitored from public sources and regional news feeds. It may relate to public health, medical research, symptoms, outbreaks, treatments, wellness, healthcare systems, or health technology.
+
+## Why it matters
+
+- It may affect public awareness or online health searches.
+- It may be connected to health policy, disease monitoring, treatment updates, or scientific research.
+- The original source should be reviewed for full details and context.
+
+## Region
+
+**United Kingdom**
+
+## Category
+
+**Outbreaks**
+
+## Source context
+
+This article summarizes a public health signal from **Google News / United Kingdom**. HantaUpdates links to the original source so readers can verify details directly.
+
+## Medical disclaimer
+
+HantaUpdates does not provide medical advice, diagnosis, or treatment. Always follow guidance from your local health authority or a qualified medical professional.
