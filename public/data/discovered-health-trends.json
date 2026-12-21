@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:50:20.782597+00:00",
+  "updated_at": "2026-12-21T02:50:03.652655+00:00",
   "total_trends": 252,
   "markets": {
     "United States": [
@@ -7,33 +7,66 @@
         "trend": "health",
         "market_code": "US",
         "category": "US Health",
-        "score": 73,
+        "score": 68,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "US",
-        "category": "US Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "US",
         "category": "US Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "US",
+        "category": "US Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "US",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "US",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+        ]
+      },
+      {
+        "trend": "outbreak",
+        "market_code": "US",
+        "category": "Outbreaks",
+        "score": 12,
+        "examples": [
+          "China reports 3 Middle East respiratory syndrome (MERS) cases - Outbreak News Today",
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link"
         ]
       },
       {
@@ -42,64 +75,20 @@
         "category": "US Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
-        ]
-      },
-      {
-        "trend": "mental",
-        "market_code": "US",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "US",
-        "category": "Mental Health",
-        "score": 11,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "US",
         "category": "US Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "US",
-        "category": "US Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "US",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -119,20 +108,31 @@
         "category": "US Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "wellness",
+        "trend": "research",
         "market_code": "US",
-        "category": "Diet & Wellness",
-        "score": 6,
+        "category": "US Health",
+        "score": 5,
         "examples": [
-          "CityLine: Winter wellness strategies with Boston's Public Health Commissioner - WCVB",
-          "Commentary: ‘Toxic’ is the most profitable word in wellness - Daily Republic",
-          "Dexter Sol Ansell Weight Loss and Child Wellness: Why Growing Young Actors Need Healthy Habits Rather Than Hollywood Diet Pressure - 大和ミュージアム（呉市海事歴史科学館）"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "US",
+        "category": "US Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -141,22 +141,22 @@
         "trend": "health",
         "market_code": "GB",
         "category": "Europe Health",
-        "score": 72,
+        "score": 68,
         "examples": [
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "New health kiosk to open in library - BBC",
-          "Health impact assessment: new national planning guide - Planning Geek"
+          "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola - World Health Organization (WHO)",
+          "New health kiosk to open in library - BBC"
         ]
       },
       {
         "trend": "medical",
         "market_code": "GB",
         "category": "Europe Health",
-        "score": 17,
+        "score": 19,
         "examples": [
-          "Zhou thanks marshals and medical team after Lap 1 Silverstone crash - Formula 1",
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments - The Guardian"
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "England facing medical supply 'crisis' with more than two shortages a week - ITVX"
         ]
       },
       {
@@ -166,8 +166,19 @@
         "score": 16,
         "examples": [
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian"
+        ]
+      },
+      {
+        "trend": "outbreak",
+        "market_code": "GB",
+        "category": "Outbreaks",
+        "score": 13,
+        "examples": [
+          "Thailand: Khon Kaen health officials warns of Mpox - Outbreak News Today",
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa",
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live"
         ]
       },
       {
@@ -179,17 +190,6 @@
           "Tackling Christmas mental health worries with NottAlone - My Nottingham News",
           "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
           "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "GB",
-        "category": "Outbreaks",
-        "score": 11,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - AOL.co.uk"
         ]
       },
       {
@@ -204,36 +204,36 @@
         ]
       },
       {
-        "trend": "health experts",
-        "market_code": "GB",
-        "category": "Europe Health",
-        "score": 9,
-        "examples": [
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian"
-        ]
-      },
-      {
-        "trend": "outbreak",
-        "market_code": "GB",
-        "category": "Outbreaks",
-        "score": 9,
-        "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Weekly Bulletin on Outbreak and other Emergencies: Week 14: 1 - 7 April 2024 | OMS | Bureau régional pour l'Afrique - WHO | Regional Office for Africa",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
-        ]
-      },
-      {
         "trend": "healthcare",
         "market_code": "GB",
         "category": "Europe Health",
+        "score": 9,
+        "examples": [
+          "About the Guest Editors | Healthcare access and disability - Nature",
+          "Egypt, GE HealthCare explore expanding medical imaging manufacturing, exports - Daily News Egypt",
+          "Technology-Enabled Deployed Healthcare: How AI and Telehealth Are Transforming Battlefield Medicine - Defence iQ"
+        ]
+      },
+      {
+        "trend": "hospital",
+        "market_code": "GB",
+        "category": "Europe Health",
+        "score": 9,
+        "examples": [
+          "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
+          "Seven previously unreported infections uncovered at Glasgow's flagship hospital - The Herald",
+          "Seven more hospital infections linked to bird droppings - The Independent"
+        ]
+      },
+      {
+        "trend": "virus",
+        "market_code": "GB",
+        "category": "Outbreaks",
         "score": 8,
         "examples": [
-          "Egypt, GE HealthCare explore expanding medical imaging manufacturing, exports - Daily News Egypt",
-          "Technology-Enabled Deployed Healthcare: How AI and Telehealth Are Transforming Battlefield Medicine - Defence iQ",
-          "Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app - Fierce Healthcare"
+          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - AOL.co.uk",
+          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
+          "'Mystery virus' symptoms which could ruin Christmas - Liverpool Echo"
         ]
       },
       {
@@ -243,30 +243,30 @@
         "score": 8,
         "examples": [
           "119 children die as measles outbreak spreads across Nigeria - İlke Haber Ajansı",
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu",
-          "Neurodevelopmental profiles of children born very preterm in early childhood - Nature"
+          "Neurodevelopmental profiles of children born very preterm in early childhood - Nature",
+          "Microplastics found in children's tonsils raise concerns about immune health - News-Medical"
         ]
       },
       {
-        "trend": "hospital",
+        "trend": "health experts",
         "market_code": "GB",
         "category": "Europe Health",
-        "score": 8,
+        "score": 7,
         "examples": [
-          "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "Seven previously unreported infections uncovered at Glasgow's flagship hospital - The Herald",
-          "Seven patients contracted infection at Glasgow hospital as report reveals findings - Glasgow Times"
-        ]
-      },
-      {
-        "trend": "warning issued",
-        "market_code": "GB",
-        "category": "Europe Health",
-        "score": 5,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
+          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
           "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - AOL.co.uk"
+        ]
+      },
+      {
+        "trend": "doctor",
+        "market_code": "GB",
+        "category": "Europe Health",
+        "score": 6,
+        "examples": [
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
+          "TV doctor explains 'mystery virus' hitting thousands - not flu or Covid - RSVP Live"
         ]
       }
     ],
@@ -275,33 +275,55 @@
         "trend": "health",
         "market_code": "DE",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "DE",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "DE",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "DE",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "DE",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "DE",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -310,64 +332,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "DE",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "DE",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "DE",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "DE",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "DE",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -387,20 +376,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "DE",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "DE",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -409,33 +409,55 @@
         "trend": "health",
         "market_code": "FR",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "FR",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "FR",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "FR",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "FR",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "FR",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -444,64 +466,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "FR",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "FR",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "FR",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "FR",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "FR",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -521,20 +510,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "FR",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "FR",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -543,33 +543,55 @@
         "trend": "health",
         "market_code": "IT",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "IT",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "IT",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "IT",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "IT",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "IT",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -578,64 +600,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "IT",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "IT",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "IT",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "IT",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "IT",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -655,20 +644,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "IT",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "IT",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -677,33 +677,55 @@
         "trend": "health",
         "market_code": "ES",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "ES",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "ES",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "ES",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "ES",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "ES",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -712,64 +734,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "ES",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "ES",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "ES",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "ES",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "ES",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -789,20 +778,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "ES",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "ES",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -811,33 +811,55 @@
         "trend": "health",
         "market_code": "SE",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "SE",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "SE",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "SE",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "SE",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "SE",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -846,64 +868,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "SE",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "SE",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "SE",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "SE",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "SE",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -923,20 +912,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "SE",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "SE",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -945,33 +945,55 @@
         "trend": "health",
         "market_code": "NL",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "NL",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "NL",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "NL",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "NL",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "NL",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -980,64 +1002,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "NL",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "NL",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "NL",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "NL",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "NL",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1057,20 +1046,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "NL",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "NL",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1079,33 +1079,55 @@
         "trend": "health",
         "market_code": "FI",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "FI",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "FI",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "FI",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "FI",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "FI",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -1114,64 +1136,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "FI",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "FI",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "FI",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "FI",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "FI",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1191,20 +1180,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "FI",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "FI",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1213,33 +1213,55 @@
         "trend": "health",
         "market_code": "NO",
         "category": "Europe Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "NO",
-        "category": "Europe Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "NO",
         "category": "Europe Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "NO",
+        "category": "Europe Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "NO",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "NO",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -1248,64 +1270,31 @@
         "category": "Europe Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "NO",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "NO",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "NO",
         "category": "Europe Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "NO",
-        "category": "Europe Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "NO",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1325,20 +1314,31 @@
         "category": "Europe Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "NO",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Europe Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "NO",
+        "category": "Europe Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1347,33 +1347,55 @@
         "trend": "health",
         "market_code": "JP",
         "category": "Asia Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "JP",
-        "category": "Asia Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "JP",
         "category": "Asia Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "JP",
+        "category": "Asia Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "JP",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "JP",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -1382,64 +1404,31 @@
         "category": "Asia Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "JP",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "JP",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "JP",
         "category": "Asia Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "JP",
-        "category": "Asia Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "JP",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1459,20 +1448,31 @@
         "category": "Asia Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "JP",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Asia Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "JP",
+        "category": "Asia Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1481,33 +1481,55 @@
         "trend": "health",
         "market_code": "CN",
         "category": "Asia Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "CN",
-        "category": "Asia Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "CN",
         "category": "Asia Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "CN",
+        "category": "Asia Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "CN",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "CN",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -1516,64 +1538,31 @@
         "category": "Asia Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "CN",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "CN",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "CN",
         "category": "Asia Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "CN",
-        "category": "Asia Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "CN",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1593,20 +1582,31 @@
         "category": "Asia Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "CN",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Asia Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "CN",
+        "category": "Asia Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1615,33 +1615,55 @@
         "trend": "health",
         "market_code": "KR",
         "category": "Asia Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "KR",
-        "category": "Asia Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "KR",
         "category": "Asia Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "KR",
+        "category": "Asia Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "KR",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "KR",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -1650,64 +1672,31 @@
         "category": "Asia Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "KR",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "KR",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "KR",
         "category": "Asia Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "KR",
-        "category": "Asia Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "KR",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -1727,20 +1716,31 @@
         "category": "Asia Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "KR",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Asia Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "KR",
+        "category": "Asia Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -1749,40 +1749,51 @@
         "trend": "health",
         "market_code": "IN",
         "category": "Asia Health",
-        "score": 72,
+        "score": 54,
         "examples": [
-          "Union Health Secretary Smt. Punya Salila Srivastava visits NDDTC, AIIMS New Delhi, reviews initiatives to strengthen addiction treatment services across the country - Press Information Bureau",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Built environment and health outcomes: an explainable machine learning analysis in Japan - Nature"
+          "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola - World Health Organization (WHO)",
+          "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026) - 医療政策機構",
+          "Health experts issue Christmas warning after early start to UK flu season - The Guardian"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "IN",
         "category": "Asia Health",
-        "score": 23,
+        "score": 26,
         "examples": [
-          "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
-          "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
-          "Nadda addresses 52nd AIIMS convocation, highlights expansion of medical education and healthcare infrastructure - DD India"
+          "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps - The Better India",
+          "About the Guest Editors | Healthcare access and disability - Nature",
+          "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026) - 医療政策機構"
         ]
       },
       {
         "trend": "medical",
         "market_code": "IN",
         "category": "Asia Health",
-        "score": 21,
+        "score": 26,
         "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Nadda addresses 52nd AIIMS convocation, highlights expansion of medical education and healthcare infrastructure - DD India",
-          "The looming makeover of medical education: Is public service losing ground to commercial interests? - Deccan Herald"
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "IN",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps - The Better India",
+          "Youth mental health warning for holidays - The Central App",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn"
         ]
       },
       {
         "trend": "warning",
         "market_code": "IN",
         "category": "Asia Health",
-        "score": 13,
+        "score": 12,
         "examples": [
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
@@ -1793,20 +1804,31 @@
         "trend": "outbreak",
         "market_code": "IN",
         "category": "Outbreaks",
-        "score": 13,
+        "score": 12,
         "examples": [
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu"
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa",
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa",
+          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "disease",
+        "market_code": "IN",
+        "category": "Asia Health",
+        "score": 10,
+        "examples": [
+          "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026) - 医療政策機構",
+          "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa"
+        ]
+      },
+      {
+        "trend": "mental health",
         "market_code": "IN",
         "category": "Mental Health",
-        "score": 12,
+        "score": 9,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Youth mental health warning for holidays - The Central App",
           "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
           "A British property owner borrowed over £1.6 million from two lenders and received mental health debt prot - The Times of India"
         ]
@@ -1815,44 +1837,11 @@
         "trend": "virus",
         "market_code": "IN",
         "category": "Outbreaks",
-        "score": 10,
+        "score": 7,
         "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
           "Nipah in Telangana: Is the virus spreading and forming new hotspots? - The Indian Express",
-          "Nipah in Telangana: Is the virus spreading and forming new hotspots? - The Indian Express"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "IN",
-        "category": "Mental Health",
-        "score": 10,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "A British property owner borrowed over £1.6 million from two lenders and received mental health debt prot - The Times of India",
-          "Kerala HC directs State Govt to rename mental health centres as RIMBS - Medical Dialogues"
-        ]
-      },
-      {
-        "trend": "nipah outbreak",
-        "market_code": "IN",
-        "category": "Outbreaks",
-        "score": 9,
-        "examples": [
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu"
-        ]
-      },
-      {
-        "trend": "children",
-        "market_code": "IN",
-        "category": "Children Health",
-        "score": 8,
-        "examples": [
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu",
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu",
-          "Virus That Can Cause Rare Paralysis In Children Detected Across California: What To Know About Enterovirus D68 - Health and Me"
+          "Nipah in Telangana: Is the virus spreading and forming new hotspots? - The Indian Express",
+          "U’khand on high alert over Nipah virus; hospitals asked to remain prepared - Pioneer Edge"
         ]
       },
       {
@@ -1867,14 +1856,25 @@
         ]
       },
       {
-        "trend": "outbreak telangana",
+        "trend": "children",
         "market_code": "IN",
-        "category": "Outbreaks",
+        "category": "Children Health",
         "score": 6,
         "examples": [
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today",
-          "Opinion: Nipah outbreak in Telangana — a lesson in One Health - Telangana Today"
+          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu",
+          "Virus That Can Cause Rare Paralysis In Children Detected Across California: What To Know About Enterovirus D68 - Health and Me",
+          "Does Bictegravir Exposure in Pregnancy Affect Children's Growth? - Medscape"
+        ]
+      },
+      {
+        "trend": "diet",
+        "market_code": "IN",
+        "category": "Diet & Wellness",
+        "score": 4,
+        "examples": [
+          "[Event Report] Non-partisan Diet Member Briefing–30-minute Health Policy Update“Finding and Connecting People with Chronic Kidney Disease (CKD): Advancing Proactive Preventive Healthcare through Data and Behavioral Science” (November 27, 2026) - 医療政策機構",
+          "How much damage can a Christmas break actually do to your diet and fitness? - Yahoo Health",
+          "Elon Musk’s Changing Figure Became a Talking Point, but His Weight Loss Experience Was Not a Typical Diet Story - 大和ミュージアム（呉市海事歴史科学館）"
         ]
       }
     ],
@@ -1885,38 +1885,27 @@
         "category": "Global Health",
         "score": 68,
         "examples": [
-          "Southport Medical Imaging Centre moves forward - Gold Coast Health",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Strikeforce targeting alleged public sector corruption within the NDIS - Australian Government Department of Health, Disability and Ageing"
+          "Tamworth Medicare Mental Health Centre Opens - Primary Health Network",
+          "Tamworth Medicare Mental Health Centre Opens - Primary Health Network",
+          "Why people with intellectual disability are being let down by the health system – and what can be done about it - UNSW Sydney"
         ]
       },
       {
         "trend": "medical",
         "market_code": "AU",
         "category": "Global Health",
-        "score": 26,
+        "score": 23,
         "examples": [
           "Southport Medical Imaging Centre moves forward - Gold Coast Health",
           "How a junior doctor built $1.2b medical unicorn Heidi Health - AFR",
-          "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare"
-        ]
-      },
-      {
-        "trend": "healthcare",
-        "market_code": "AU",
-        "category": "Global Health",
-        "score": 16,
-        "examples": [
-          "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare",
-          "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare",
-          "AMA seeks common foundations for state health AI sandboxes - Healthcare IT News"
+          "Southport Medical Imaging Centre moves forward - Gold Coast Health"
         ]
       },
       {
         "trend": "warning",
         "market_code": "AU",
         "category": "Global Health",
-        "score": 15,
+        "score": 14,
         "examples": [
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
@@ -1924,36 +1913,36 @@
         ]
       },
       {
-        "trend": "mental",
+        "trend": "healthcare",
         "market_code": "AU",
-        "category": "Mental Health",
-        "score": 11,
+        "category": "Global Health",
+        "score": 13,
         "examples": [
-          "Geelong crew charts course for mental health - Times News Group",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn"
-        ]
-      },
-      {
-        "trend": "cancer",
-        "market_code": "AU",
-        "category": "Chronic Disease",
-        "score": 10,
-        "examples": [
-          "'A broken relationship': cancer patient's battle over health record snoop - The Border Mail",
-          "Patients with deadly cancer forced to pay $80,000 for drug in PBS deadlock - The Australian",
-          "IPOS Calls for Members to Join Serious Mental Illness and Cancer Special Interest Group - Oncodaily"
+          "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare",
+          "AMA seeks common foundations for state health AI sandboxes - Healthcare IT News",
+          "AI in healthcare - ActuIA"
         ]
       },
       {
         "trend": "outbreak",
         "market_code": "AU",
         "category": "Outbreaks",
+        "score": 11,
+        "examples": [
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa",
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "Half of Confirmed Ebola Patients Die in DR Congo Outbreak - tovima.com"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "AU",
+        "category": "Mental Health",
         "score": 10,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Weekly Bulletin on Outbreak and other Emergencies: Week 14: 1 - 7 April 2024 | OMS | Bureau régional pour l'Afrique - WHO | Regional Office for Africa"
+          "Tamworth Medicare Mental Health Centre Opens - Primary Health Network",
+          "Youth mental health warning for holidays - The Central App",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn"
         ]
       },
       {
@@ -1962,53 +1951,64 @@
         "category": "Mental Health",
         "score": 9,
         "examples": [
-          "Geelong crew charts course for mental health - Times News Group",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Geelong crew charts course for mental health - Times News Group"
+          "Tamworth Medicare Mental Health Centre Opens - Primary Health Network",
+          "Youth mental health warning for holidays - The Central App",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "AU",
         "category": "Global Health",
-        "score": 9,
+        "score": 7,
         "examples": [
           "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare",
-          "From medical imaging to personalised care — the promise of MuscleMap - Hospital + Healthcare",
-          "Seven more hospital infections linked to bird droppings - The Independent"
+          "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
+          "Rising healthcare spending, hospital investment to drive APAC medical device sales - Healthcare Asia Magazine"
+        ]
+      },
+      {
+        "trend": "disease",
+        "market_code": "AU",
+        "category": "Global Health",
+        "score": 7,
+        "examples": [
+          "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+          "Heavy rains heighten disease risks as health experts urge preventive action - Daily News",
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa"
         ]
       },
       {
         "trend": "children",
         "market_code": "AU",
         "category": "Children Health",
-        "score": 8,
+        "score": 7,
         "examples": [
-          "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu",
           "Neurodevelopmental profiles of children born very preterm in early childhood - Nature",
-          "Microplastics found in children's tonsils raise concerns about immune health - News-Medical"
+          "Microplastics found in children's tonsils raise concerns about immune health - News-Medical",
+          "Does Bictegravir Exposure in Pregnancy Affect Children's Growth? - Medscape"
         ]
       },
       {
-        "trend": "health experts",
+        "trend": "heart",
         "market_code": "AU",
-        "category": "Global Health",
+        "category": "Chronic Disease",
         "score": 6,
         "examples": [
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror"
+          "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+          "Doctors Said He Might Not Live to 16: Bobby Darin Cause of Death at 37, and the Heart Infection Surgery Could Not Save - www.mcgoo.com.au",
+          "4 Nuts and Seeds High in Omega-3s To Support Your Heart Health - Health.com"
         ]
       },
       {
         "trend": "drug",
         "market_code": "AU",
         "category": "Drug & Treatment News",
-        "score": 5,
+        "score": 6,
         "examples": [
-          "Patients with deadly cancer forced to pay $80,000 for drug in PBS deadlock - The Australian",
-          "Food and Drug Administration - Britannica",
-          "Patient-derived cancer models mimicked clinical trial drug responses - Drug Discovery News"
+          "‘Divorce drug’: Unique side effect in drug - News.com.au",
+          "‘Divorce drug’: Unique side effect in drug - News.com.au",
+          "Food and Drug Administration - Britannica"
         ]
       }
     ],
@@ -2017,99 +2017,77 @@
         "trend": "health",
         "market_code": "CA",
         "category": "Global Health",
-        "score": 64,
+        "score": 59,
         "examples": [
           "Sudbury youth mental health program now taking community referrals - Sudbury News",
-          "190,000 Christmas lights shine near Regina for mental health - 980 CJME",
-          "Redefining toughness: Grande Prairie researchers examine mental health in trades, oil and gas - CBC"
+          "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola - World Health Organization (WHO)",
+          "190,000 Christmas lights shine near Regina for mental health - 980 CJME"
         ]
       },
       {
         "trend": "medical",
         "market_code": "CA",
         "category": "Global Health",
-        "score": 22,
+        "score": 20,
         "examples": [
-          "Springwater writing its own prescription for Elmvale medical services - CollingwoodToday.ca",
-          "Zhou thanks marshals and medical team after Lap 1 Silverstone crash - Formula 1",
-          "'1 DROP DANS EVERY OEIL AT BEDTIME': Official criticizes medical app - Telegraph-Journal"
+          "'Really inspiring': Sault native presents research at Harvard Medical School - SooToday.com",
+          "Township writing its own prescription for Elmvale medical services - OrilliaMatters.com",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "CA",
         "category": "Global Health",
-        "score": 17,
+        "score": 18,
         "examples": [
-          "Egypt, GE HealthCare explore expanding medical imaging manufacturing, exports - Daily News Egypt",
-          "Executives share their biggest fears about AI in healthcare, Part 2 - MobiHealthNews",
-          "AMA seeks common foundations for state health AI sandboxes - Healthcare IT News"
+          "$23-million investment to advance healthcare AI and connect data from 160 Canadian hospitals - www.hospitalnews.com",
+          "About the Guest Editors | Healthcare access and disability - Nature",
+          "$23-million investment to advance healthcare AI and connect data from 160 Canadian hospitals - www.hospitalnews.com"
         ]
       },
       {
         "trend": "mental",
         "market_code": "CA",
         "category": "Mental Health",
-        "score": 15,
+        "score": 17,
         "examples": [
           "Sudbury youth mental health program now taking community referrals - Sudbury News",
           "190,000 Christmas lights shine near Regina for mental health - 980 CJME",
-          "Redefining toughness: Grande Prairie researchers examine mental health in trades, oil and gas - CBC"
+          "Supporting mental health in Regina through the magic of Christmas lights - Yahoo News Canada"
         ]
       },
       {
         "trend": "mental health",
         "market_code": "CA",
         "category": "Mental Health",
-        "score": 14,
+        "score": 16,
         "examples": [
           "Sudbury youth mental health program now taking community referrals - Sudbury News",
           "190,000 Christmas lights shine near Regina for mental health - 980 CJME",
-          "Redefining toughness: Grande Prairie researchers examine mental health in trades, oil and gas - CBC"
-        ]
-      },
-      {
-        "trend": "warning",
-        "market_code": "CA",
-        "category": "Global Health",
-        "score": 13,
-        "examples": [
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "CA",
-        "category": "Outbreaks",
-        "score": 9,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - AOL.co.uk",
-          "COVID-19 virus spreading quickly through Alberta, health data shows - CBC"
-        ]
-      },
-      {
-        "trend": "hospital",
-        "market_code": "CA",
-        "category": "Global Health",
-        "score": 9,
-        "examples": [
-          "Seven more hospital infections linked to bird droppings - The Independent",
-          "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "Quebec hospital leading strategy to address pregnant women’s mental health issues - CP24"
+          "Supporting mental health in Regina through the magic of Christmas lights - Yahoo News Canada"
         ]
       },
       {
         "trend": "outbreak",
         "market_code": "CA",
         "category": "Outbreaks",
-        "score": 8,
+        "score": 12,
         "examples": [
           "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
           "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live"
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa"
+        ]
+      },
+      {
+        "trend": "warning",
+        "market_code": "CA",
+        "category": "Global Health",
+        "score": 12,
+        "examples": [
+          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
+          "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
@@ -2119,30 +2097,52 @@
         "score": 8,
         "examples": [
           "Multiple Myeloma: Improved Prognosis With the Latest Treatments - Memorial Sloan Kettering Cancer Center",
-          "He Has Bladder Cancer at 67 as a New Vaccine Clears an Early Test. A Shot Given in a Clinic Falls Outside Medicare’s $2,400 Drug Cap, and His Share Has No Limit - The Globe and Mail",
-          "Pharmalittle: We're reading about mRNA cancer vaccine results, betting on clinical trials, and more - STAT"
+          "Pharmalittle: We're reading about mRNA cancer vaccine results, betting on clinical trials, and more - STAT",
+          "He Has Bladder Cancer at 67 as a New Vaccine Clears an Early Test. A Shot Given in a Clinic Falls Outside Medicare’s $2,400 Drug Cap, and His Share Has No Limit - The Globe and Mail"
         ]
       },
       {
-        "trend": "health experts",
+        "trend": "disease",
+        "market_code": "CA",
+        "category": "Global Health",
+        "score": 6,
+        "examples": [
+          "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+          "Heavy rains heighten disease risks as health experts urge preventive action - Daily News",
+          "OMS África Node Disease outbreak - Cholera - Democratic Republic of the Congo - 15 December 2015 - WHO | Regional Office for Africa"
+        ]
+      },
+      {
+        "trend": "research",
         "market_code": "CA",
         "category": "Global Health",
         "score": 5,
         "examples": [
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror"
+          "'Really inspiring': Sault native presents research at Harvard Medical School - SooToday.com",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
         ]
       },
       {
-        "trend": "drug",
+        "trend": "heart",
         "market_code": "CA",
-        "category": "Drug & Treatment News",
+        "category": "Chronic Disease",
         "score": 5,
         "examples": [
-          "Ministers’ statements on B.C. surpassing 20,000 drug overdose deaths - BC Gov News",
-          "He Has Bladder Cancer at 67 as a New Vaccine Clears an Early Test. A Shot Given in a Clinic Falls Outside Medicare’s $2,400 Drug Cap, and His Share Has No Limit - The Globe and Mail",
-          "Novartis' drug scores first approval for Sjögren’s disease - Drug Discovery News"
+          "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+          "4 Nuts and Seeds High in Omega-3s To Support Your Heart Health - Health.com",
+          "Show 1498: The Hidden Heart Risk Your Cholesterol Test Misses - The People's Pharmacy"
+        ]
+      },
+      {
+        "trend": "infection",
+        "market_code": "CA",
+        "category": "Outbreaks",
+        "score": 5,
+        "examples": [
+          "A Hidden Threat: Acrometastasis Mimicking Infection of the Hand - Cureus",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |",
+          "Brandi Glanville now blames facial disfigurement on dental infection: ‘Pandora’s box opened’ - Page Six"
         ]
       }
     ],
@@ -2151,33 +2151,55 @@
         "trend": "health",
         "market_code": "AE",
         "category": "Arab Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "AE",
-        "category": "Arab Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "AE",
         "category": "Arab Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "AE",
+        "category": "Arab Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "AE",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "AE",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -2186,64 +2208,31 @@
         "category": "Arab Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "AE",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "AE",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "AE",
         "category": "Arab Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "AE",
-        "category": "Arab Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "AE",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -2263,20 +2252,31 @@
         "category": "Arab Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "AE",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Arab Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "AE",
+        "category": "Arab Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -2285,33 +2285,55 @@
         "trend": "health",
         "market_code": "SA",
         "category": "Arab Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "SA",
-        "category": "Arab Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "SA",
         "category": "Arab Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "SA",
+        "category": "Arab Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "SA",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "SA",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -2320,64 +2342,31 @@
         "category": "Arab Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "SA",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "SA",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "SA",
         "category": "Arab Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "SA",
-        "category": "Arab Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "SA",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -2397,20 +2386,31 @@
         "category": "Arab Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "SA",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Arab Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "SA",
+        "category": "Arab Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -2419,33 +2419,55 @@
         "trend": "health",
         "market_code": "QA",
         "category": "Arab Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "QA",
-        "category": "Arab Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "QA",
         "category": "Arab Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "QA",
+        "category": "Arab Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "QA",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "QA",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -2454,64 +2476,31 @@
         "category": "Arab Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "QA",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "QA",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "QA",
         "category": "Arab Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "QA",
-        "category": "Arab Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "QA",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -2531,20 +2520,31 @@
         "category": "Arab Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "QA",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Arab Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "QA",
+        "category": "Arab Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -2553,33 +2553,55 @@
         "trend": "health",
         "market_code": "JO",
         "category": "Arab Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "JO",
-        "category": "Arab Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "JO",
         "category": "Arab Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "JO",
+        "category": "Arab Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "JO",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "JO",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -2588,64 +2610,31 @@
         "category": "Arab Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "JO",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "JO",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "JO",
         "category": "Arab Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "JO",
-        "category": "Arab Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "JO",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -2665,20 +2654,31 @@
         "category": "Arab Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "JO",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Arab Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "JO",
+        "category": "Arab Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ],
@@ -2687,33 +2687,55 @@
         "trend": "health",
         "market_code": "LB",
         "category": "Arab Health",
-        "score": 73,
+        "score": 69,
         "examples": [
           "Nutrition and Women’s Health - University of Idaho",
           "Congress passes major health package, confirms surgeon general and HHS appointees - STAT",
-          "Chairman Guthrie, Ranking Member Pallone Celebrate Senate Passage of Health Package to Promote the Health and Wellbeing of Americans - House.gov"
-        ]
-      },
-      {
-        "trend": "medical",
-        "market_code": "LB",
-        "category": "Arab Health",
-        "score": 22,
-        "examples": [
-          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
-          "Person in ICU after overnight medical call in Greenville turns into forensic investigation - FOX Carolina News"
+          "Senate ties up sweeping year-end health package - Axios"
         ]
       },
       {
         "trend": "healthcare",
         "market_code": "LB",
         "category": "Arab Health",
-        "score": 20,
+        "score": 23,
         "examples": [
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Senate sends healthcare legislative package to President Trump's desk - Fierce Healthcare",
           "Congress passes bipartisan healthcare package - Modern Healthcare"
+        ]
+      },
+      {
+        "trend": "medical",
+        "market_code": "LB",
+        "category": "Arab Health",
+        "score": 21,
+        "examples": [
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Changes in the Socioeconomic Profile of Medical Graduates at a Brazilian Private University: Implications for Equity and Medical Education - Cureus",
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
+        ]
+      },
+      {
+        "trend": "mental",
+        "market_code": "LB",
+        "category": "Mental Health",
+        "score": 14,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian"
+        ]
+      },
+      {
+        "trend": "mental health",
+        "market_code": "LB",
+        "category": "Mental Health",
+        "score": 13,
+        "examples": [
+          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
+          "Mental health and healthcare top Hidalgo County’s priorities for the 90th Legislature - Rio Grande Guardian",
+          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
         ]
       },
       {
@@ -2722,64 +2744,31 @@
         "category": "Arab Health",
         "score": 12,
         "examples": [
-          "Testing a San Diego medical center a priority after rare California toxic exposure warning - inewsource",
           "Health experts issue Christmas warning after early start to UK flu season - The Guardian",
+          "Jenny McCarthy 'scared' over warning from doctor after health incident: 'Can come back at any time' - HELLO!",
           "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season - Fox News"
         ]
       },
       {
-        "trend": "mental",
+        "trend": "outbreak",
         "market_code": "LB",
-        "category": "Mental Health",
-        "score": 12,
-        "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida"
-        ]
-      },
-      {
-        "trend": "mental health",
-        "market_code": "LB",
-        "category": "Mental Health",
+        "category": "Outbreaks",
         "score": 11,
         "examples": [
-          "Modern Mental Health Alert - Part 3: Millions Silently Suffer from Mental Disorders - Vietnam.vn",
-          "Patrick Kennedy's push to strengthen mental health services and addiction recovery - NBC 6 South Florida",
-          "Los Alamos High School Peer Ambassadors Turn Student Voice Into Action On Mental Health - Los Alamos Reporter"
+          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+          "SEVERE WEATHER OUTBREAK POSSIBLE WEDNESDAY ACROSS THE SOUTHEAST & GEORGIA - Howl.link",
+          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy"
         ]
       },
       {
         "trend": "hospital",
         "market_code": "LB",
         "category": "Arab Health",
-        "score": 10,
+        "score": 7,
         "examples": [
           "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)",
           "NHS board failed to fully investigate hospital fungal infections, review finds - BBC",
-          "The flu came early to Washington state, and it’s putting many people in the hospital - Oregon Public Broadcasting - OPB"
-        ]
-      },
-      {
-        "trend": "health care",
-        "market_code": "LB",
-        "category": "Arab Health",
-        "score": 8,
-        "examples": [
-          "6 Bipartisan Health Care Provisions by Sen. Smith Set to Become Law - Senator Tina Smith (.gov)",
-          "Senate passes bipartisan measure to stem health care costs - The Washington Post",
-          "Senate passes bipartisan health care package - The Hill"
-        ]
-      },
-      {
-        "trend": "virus",
-        "market_code": "LB",
-        "category": "Outbreaks",
-        "score": 8,
-        "examples": [
-          "Flu warning issued by health experts as virus hits early with cases highest in 5-14 year olds - The Mirror",
-          "A Deadly Virus Nears a Megacity - The New York Times",
-          "2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post"
+          "There’s no place like home: Three Children’s Hospital physicians return to Sacramento to care for their community - UC Davis Health"
         ]
       },
       {
@@ -2799,20 +2788,31 @@
         "category": "Arab Health",
         "score": 6,
         "examples": [
-          "The Watch: Oil And Gas Leaks Threaten Health Of Millions In Us - Public Health Watch",
-          "About the Guest Editors | Trustworthy AI in public health - Nature",
-          "Cook County Public Health: Flu and COVID-19 Cases Rising, Get Vaccinated - Cook County Department of Public Health"
+          "The Path Forward For Public Health - Health Affairs",
+          "About this Collection | Trustworthy AI in public health - Nature",
+          "The Path Forward For Public Health - Health Affairs"
         ]
       },
       {
-        "trend": "outbreak",
+        "trend": "research",
         "market_code": "LB",
-        "category": "Outbreaks",
-        "score": 6,
+        "category": "Arab Health",
+        "score": 5,
         "examples": [
-          "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
-          "Governors Criticize Federal Inaction on Measles Outbreak - Respiratory Therapy",
-          "Texas EHV-1 Outbreak: Horse Owners Warned Statewide - Hoodline"
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "UAB creates office to expand military medical training, research - WBRC",
+          "Functions of anting behavior in birds: Prevention of parasite infection using chemical substances of ants - Asia Research News |"
+        ]
+      },
+      {
+        "trend": "medical center",
+        "market_code": "LB",
+        "category": "Arab Health",
+        "score": 5,
+        "examples": [
+          "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
+          "Texoma Family Shelter helps Sherman Medical Center employees after closure - KXII",
+          "Wright-Patterson Medical Center wins Top Hospital Award - Department of the Air Force (.mil)"
         ]
       }
     ]
