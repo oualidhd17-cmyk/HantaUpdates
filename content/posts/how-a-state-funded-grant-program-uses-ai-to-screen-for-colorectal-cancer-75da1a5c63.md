@@ -1,0 +1,65 @@
+---
+title: "How a state-funded grant program uses AI to screen for colorectal cancer"
+description: "How a state-funded grant program uses AI to screen for colorectal cancer Capitol News Illinois"
+slug: "how-a-state-funded-grant-program-uses-ai-to-screen-for-colorectal-cancer-75da1a5c63"
+category: "Medical Technology"
+region: "United States"
+source: "Google News / United States"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWm9JaU5YcnBZTTFNMENEODJBanVRRWFUTGxWQUhzMU54MmRZYXp5OG1MMG9LaE5DUFp2R3VlaXh0V3B4eFh3MzlXbVY2TnpLT2VycUNJYjZwQm1UM2RjVjN5RUFHaVZCaGVTNVhNOGNyTXRjLVZsMS13aFpSdWJka0VpeldiMDNRNTc0NjBxR01DOW44TC1RLXg3SmJrOVY2MXV4SG04NFhxc2NEbTgw?oc=5"
+source_confidence: "medium"
+published_at: "Wed, 30 Dec 2026 13:12:03 GMT"
+generated_at: "2026-12-30T13:17:14.361369+00:00"
+image_url: "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+trend: "public health"
+keywords:
+  - "public health"
+  - "medical technology"
+  - "united states health news"
+  - "health trends"
+  - "medical news"
+  - "state-funded"
+  - "grant"
+  - "program"
+  - "uses"
+  - "screen"
+  - "colorectal"
+  - "cancer"
+  - "capitol"
+  - "illinois"
+---
+
+# How a state-funded grant program uses AI to screen for colorectal cancer
+
+How a state-funded grant program uses AI to screen for colorectal cancer Capitol News Illinois
+
+## Why this topic is trending
+
+This update was selected because it is connected to a detected health trend in **United States**.
+
+Tracked trend: **public health**.
+
+## What happened
+
+This update is part of a wider health signal being monitored from public sources and regional news feeds. It may relate to public health, medical research, symptoms, outbreaks, treatments, wellness, healthcare systems, or health technology.
+
+## Why it matters
+
+- It may affect public awareness or online health searches.
+- It may be connected to health policy, disease monitoring, treatment updates, or scientific research.
+- The original source should be reviewed for full details and context.
+
+## Region
+
+**United States**
+
+## Category
+
+**Medical Technology**
+
+## Source context
+
+This article summarizes a public health signal from **Google News / United States**. HantaUpdates links to the original source so readers can verify details directly.
+
+## Medical disclaimer
+
+HantaUpdates does not provide medical advice, diagnosis, or treatment. Always follow guidance from your local health authority or a qualified medical professional.
